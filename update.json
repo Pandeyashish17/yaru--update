@@ -1,8 +1,7 @@
 {
-  "versionCode": 1,
+  "versionCode": 5,
   "versionName": "1.5",
-  "currentapkUrl": "https://github.com/USERNAME/REPO/releases/download/v1.5/app.apk",
-  "newapkUrl": "https://github.com/USERNAME/REPO/releases/download/v1.5/app.apk"
+  "apkUrl": "YOUR_APK_DOWNLOAD_LINK",
   "updateMessage": "New version available!",
   "mandatory": false
 }
